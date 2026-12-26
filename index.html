@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sverige–Finland JVM 2027</title>
-<meta name="claude:search" content="Nedräkning på storbild inför hockeymatchen Sverige–Finland i JVM 2027. Nio helskärmssidor växlar automatiskt: klocka, inbördes möten, klassiska matcher, trupper, nyckelspelare, medaljer och spelschema. När sändningen börjar visas en stor notis med länk till SVT Play. Styrs med piltangenter eller fjärrkontroll. Juldekor med ljusslinga, snö och tomteluvor. Matchfoton i bakgrunden, som grafik från en NHL-sändning i blått, gult, vitt och svart.">
+<meta name="claude:search" content="Nedräkning på storbild inför hockeymatchen Sverige–Finland i JVM 2027. Nio helskärmssidor växlar automatiskt: klocka, inbördes möten, klassiska matcher, trupper, nyckelspelare, medaljer och spelschema. Varje sida visar ett idolkort med en svensk spelare. När sändningen börjar går tuta, jubel och konfetti igång med en stor notis med länk till SVT Play. Styrs med piltangenter eller fjärrkontroll. Juldekor med ljusslinga, snö och tomteluvor. Matchfoton i bakgrunden, som grafik från en NHL-sändning i blått, gult, vitt och svart.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,800;1,900&display=swap">
 <style>
@@ -59,10 +59,10 @@ h2{font-size:104px}
 .row .w{justify-self:end;width:320px;text-align:center;transform:skewX(-10deg);font-weight:700;padding:4px 0}
 .w.S{background:var(--blue);color:#fff}.w.F{background:#fff;color:var(--fin)}
 /* 4 */
-.cl{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:0;margin:46px -90px 0;height:640px}
-.cl div{padding:44px 44px 0 60px}
+.cl{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:0;margin:46px 300px 0 -90px;height:640px}
+.cl div{padding:44px 22px 0 34px}
 .cl .y{font-size:120px}.cl .r{font-size:104px;font-weight:700;margin:26px 0 8px}
-.cl h3{font-size:42px;margin-top:6px}.cl p{font-size:36px;font-weight:500;line-height:1.25}
+.cl h3{font-size:37px;margin-top:6px;white-space:nowrap}.cl p{font-size:34px;font-weight:500;line-height:1.25}
 /* trupp */
 .sq{display:grid;grid-template-columns:repeat(4,1fr);grid-column-gap:46px;margin-top:34px}
 .sq h3{font-size:42px;padding-bottom:8px;border-bottom:6px solid;margin-bottom:10px}
@@ -74,15 +74,15 @@ h2{font-size:104px}
 .sw{color:#fff}.sw b,.sw h3{color:var(--yel)}
 .fi b,.fi h3{color:var(--fin)}
 /* 7 */
-.st{display:grid;grid-template-columns:repeat(3,1fr);margin:34px -90px 0}
-.st div{height:345px;padding:34px 40px 0 200px;position:relative}
-.st .no{position:absolute;left:44px;top:32px;font-size:150px}
-.st h3{font-size:58px;line-height:1}.st p{font-size:35px;font-weight:500;margin-top:12px;line-height:1.22}
+.st{display:grid;grid-template-columns:repeat(3,1fr);margin:34px 300px 0 -90px}
+.st div{height:345px;padding:34px 24px 0 176px;position:relative}
+.st .no{position:absolute;left:28px;top:32px;font-size:140px}
+.st h3{font-size:50px;line-height:1;white-space:nowrap}.st p{font-size:33px;font-weight:500;margin-top:12px;line-height:1.22}
 .a{background:var(--blue)}.a .no{color:var(--yel)}.b{background:var(--ice);color:var(--blk)}.b .no,.b h3{color:var(--fin)}
 .a.alt{background:var(--deep)}.b.alt{background:#dbe6ef}
 /* 8 */
-.md{margin-top:48px}
-.mr{display:grid;grid-template-columns:330px repeat(3,1fr);height:260px;align-items:center;border-top:5px solid var(--blk)}
+.md{margin:48px 340px 0 0}
+.mr{display:grid;grid-template-columns:300px repeat(3,1fr);height:260px;align-items:center;border-top:5px solid var(--blk)}
 .mr h3{font-size:86px;font-style:italic;font-weight:900}
 .mr .m{display:flex;align-items:center;font-size:44px}
 .mr .m b{width:170px;height:170px;border-radius:50%;margin-right:26px;text-align:center;font-size:110px;line-height:166px;font-weight:700}
@@ -144,6 +144,26 @@ h2{font-size:104px}
 #ten b{display:block;font-size:900px;line-height:1040px;font-style:italic;font-weight:900;color:var(--yel)}
 #ten .t0{animation:ten0 .9s ease-out both}#ten .t1{animation:ten1 .9s ease-out both}
 @keyframes ten0{from{transform:scale(1.9);opacity:0}30%{opacity:1}to{transform:scale(1)}}@keyframes ten1{from{transform:scale(1.9);opacity:0}30%{opacity:1}to{transform:scale(1)}}
+/* idolkort */
+#kort{position:absolute;width:300px;height:420px;transform-origin:0 0}
+.kc{position:relative;width:300px;height:420px;background:#fff;border-radius:16px;padding:12px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.45);color:#0a0c10}
+.s.on .kc{animation:flip .8s .95s cubic-bezier(.2,1.1,.4,1) both}
+@keyframes flip{from{transform:perspective(900px) translateY(60px) rotateY(100deg);opacity:0}to{transform:none;opacity:1}}
+.kc svg{display:block;width:276px;height:262px;border-radius:8px 8px 0 0}
+.kc .n{height:134px;background:#ffcd00;border-radius:0 0 8px 8px;padding:10px 14px;line-height:1}
+.kc .n b{display:block;font-size:44px;font-style:italic;font-weight:900;white-space:nowrap}
+.kc .n small{display:block;font-size:28px;font-weight:600;white-space:nowrap}
+.kc .n span{display:block;font-size:28px;font-weight:600;margin-top:7px;white-space:nowrap}
+.kc:after{content:"";position:absolute;left:-160px;top:-40px;width:90px;height:520px;background:rgba(255,255,255,.5);transform:rotate(18deg)}
+.s.on .kc:after{animation:glans 5s 2s ease-in-out infinite}
+@keyframes glans{0%{transform:translateX(0) rotate(18deg)}22%,100%{transform:translateX(620px) rotate(18deg)}}
+/* strålkastare */
+.lys{position:absolute;top:-120px;width:420px;height:1200px;transform-origin:50% 0;opacity:.34;-webkit-clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);background:linear-gradient(180deg,#fff,rgba(255,255,255,0) 92%);animation:lys 6s ease-in-out infinite alternate}
+@keyframes lys{from{transform:rotate(-34deg)}to{transform:rotate(34deg)}}
+/* konfetti */
+#konf{position:absolute;left:0;top:0;width:1920px;height:960px;overflow:hidden;pointer-events:none}
+#konf i{position:absolute;top:-50px;animation:konf linear infinite}
+@keyframes konf{0%{transform:translate(0,0) rotate(0) scaleX(1)}50%{transform:translate(70px,540px) rotate(400deg) scaleX(.3)}100%{transform:translate(-40px,1080px) rotate(800deg) scaleX(1)}}
 /* sändningsnotis */
 #air{display:none;position:absolute;left:0;top:0;width:1920px;height:960px;z-index:4;background:var(--yel);color:var(--blk)}
 #air.on{display:block}
@@ -165,10 +185,10 @@ h2{font-size:104px}
 #nav i u{display:block;height:10px;width:0;background:var(--yel)}
 #mini{font-size:60px;font-weight:700;margin-left:32px;font-variant-numeric:tabular-nums;white-space:nowrap}
 #ctl{position:absolute;right:90px;bottom:140px;opacity:0;transition:opacity .3s;z-index:5}
-#ctl.show{opacity:1}
+#ctl.show{opacity:1}#ctl.mute{opacity:1}#ctl.mute:not(.show) button{display:none}#ctl.mute:not(.show) #ljud{display:inline-block}#ljud{background:var(--yel)!important;color:#0a0c10!important}
 #ctl button{font:700 32px "Barlow Condensed",Arial,sans-serif;background:#000;color:#fff;border:3px solid #fff;height:70px;padding:0 28px;margin-left:12px;cursor:pointer}
 button:focus{outline:5px solid var(--yel);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){.s,.s.on{transition:none}.s.on .up,.s.on .zoom,.s.on .an,.s.on .hl,.s.on .hr,.s.on .slam,#air.on h2,.t0,.t1,#ten .t0,#ten .t1{animation:none}.s.on .hat{animation:none;transform:rotate(var(--r))}#jul .g1,#jul .g2{animation:none}#ice{display:none}}
+@media(prefers-reduced-motion:reduce){.s,.s.on{transition:none}.s.on .up,.s.on .zoom,.s.on .an,.s.on .hl,.s.on .hr,.s.on .slam,#air.on h2,.t0,.t1,#ten .t0,#ten .t1{animation:none}.s.on .kc,.s.on .kc:after,.lys{animation:none}#konf{display:none}.s.on .hat{animation:none;transform:rotate(var(--r))}#jul .g1,#jul .g2{animation:none}#ice{display:none}}
 </style>
 </head>
 <body>
@@ -179,6 +199,7 @@ button:focus{outline:5px solid var(--yel);outline-offset:3px}
 <div class="hl" style="position:absolute;left:0;top:0;width:1920px;height:960px;-webkit-clip-path:polygon(0 0,1045px 0,876px 960px,0 960px);clip-path:polygon(0 0,1045px 0,876px 960px,0 960px);background:#0057a8"><div class="ph zoom" style="width:1440px;left:-400px;top:225px;background-image:url(bilder/anfall.jpg);--o:linear-gradient(180deg,#0057a8 0,rgba(0,87,168,.15) 14%,rgba(0,58,120,.2) 100%)"></div></div>
 <div class="hr" style="position:absolute;left:0;top:0;width:1920px;height:960px;-webkit-clip-path:polygon(1061px 0,1920px 0,1920px 960px,892px 960px);clip-path:polygon(1061px 0,1920px 0,1920px 960px,892px 960px)"><div class="ph zoom" style="left:760px;width:1845px;background-image:url(bilder/finland.jpg);--o:linear-gradient(180deg,rgba(247,250,252,.97) 0,rgba(247,250,252,.82) 24%,rgba(247,250,252,0) 48%)"></div></div>
 
+<div class="lys" style="left:300px"></div><div class="lys" style="left:1200px;animation-duration:7.5s;animation-direction:alternate-reverse"></div>
 <div id="ice" aria-hidden="true"></div>
 <h1 class="team" id="hs">Sverige<svg class="flag" viewBox="0 0 16 10" aria-hidden="true"><path fill="#0057a8" d="M0 0h16v10H0z"/><path fill="#ffcd00" d="M5 0h2v10H5zM0 4h16v2H0z"/></svg><small>Regerande juniorvärldsmästare</small></h1>
 <h1 class="team" id="hf"><svg class="flag" viewBox="0 0 18 11" aria-hidden="true"><path fill="#fff" stroke="#c8d5df" stroke-width=".3" d="M0 0h18v11H0z"/><path fill="#12337c" d="M5 0h3v11H5z"/><path fill="#12337c" d="M0 4h18v3H0z"/></svg>Finland<small>Guld senast 2019</small></h1>
@@ -213,12 +234,12 @@ button:focus{outline:5px solid var(--yel);outline-offset:3px}
 <div class="a"><p class="big y">2026</p><h3>Semifinal, Minnesota</h3><p class="r">4–3</p><p>Anton Frondell sätter den avgörande straffen. I finalen slår Sverige Tjeckien med <span style="white-space:nowrap">4–2</span>.</p></div>
 </div></div></section>
 
-<section class="s swe"><div class="ph zoom" style="background-image:url(bilder/hyllning.jpg);--o:linear-gradient(90deg,rgba(0,58,120,.95),rgba(0,87,168,.86));"></div><div class="ph" style="left:90px;top:610px;width:393px;height:300px;transform:skewX(-6deg);background-image:url(bilder/mv-swe.jpg);--o:none"></div><div class="in sw">
+<section class="s swe"><div class="ph zoom" style="background-image:url(bilder/hyllning.jpg);--o:linear-gradient(90deg,rgba(0,58,120,.95),rgba(0,87,168,.86));"></div><div class="in sw">
 <h2 class="up">Juniorkronorna</h2>
 <div class="sq" id="sweSq"></div>
 </div></section>
 
-<section class="s ice"><div class="ph zoom" style="background-image:url(bilder/finland.jpg);--o:rgba(241,246,250,.9);"></div><div class="ph" style="left:90px;top:610px;width:393px;height:300px;transform:skewX(-6deg);background-image:url(bilder/mv-fin.jpg);--o:none"></div><div class="in fi">
+<section class="s ice"><div class="ph zoom" style="background-image:url(bilder/finland.jpg);--o:rgba(241,246,250,.9);"></div><div class="in fi">
 <h2 class="up" style="color:var(--fin)">Nuoret Leijonat</h2>
 <div class="sq" id="finSq"></div>
 </div></section>
@@ -259,9 +280,10 @@ button:focus{outline:5px solid var(--yel);outline-offset:3px}
 <div id="ten"><b id="tn"></b></div>
 
 <div id="air" role="alertdialog" aria-labelledby="airh"><div class="ph" style="background-image:url(bilder/anfall.jpg);--o:none"></div>
-<div class="tx"><h2 id="airh">Sändningen har börjat!</h2><p id="airp"></p><div class="bt"><button id="airx">Visa sidorna</button><a id="svt" href="https://www.svtplay.se/ishockey-junior-vm">På dator: svtplay.se</a></div></div></div>
+<div class="tx"><h2 id="airh">Sändningen har börjat!</h2><p id="airp"></p><div class="bt"><button id="airx">Visa sidorna</button><a id="svt" href="https://www.svtplay.se/ishockey-junior-vm">På dator: svtplay.se</a></div></div><div id="konf" aria-hidden="true"></div></div>
 
-<div id="ctl"><button id="pause">Pausa</button><button id="full">Helskärm</button></div>
+<div id="kort"></div>
+<div id="ctl"><button id="ljud">Slå på ljudet</button><button id="pause">Pausa</button><button id="full">Helskärm</button></div>
 <div id="bar"><strong>Annandagshockey i JVM</strong><div id="nav"></div><span id="mini"></span></div>
 </div>
 <script>
@@ -275,9 +297,10 @@ function squad(id,g,d,f){
  function L(a){return a.map(function(p){return '<div class="pl"><b>'+p[0]+'</b><span>'+p[1]+'<i>'+(p[2]||'&nbsp;')+'</i></span></div>'}).join('')}
  $(id).innerHTML='<div><h3>Målvakter</h3>'+L(g)+'</div><div><h3>Backar</h3>'+L(d)+'</div><div><h3>Forwards</h3>'+L(f.slice(0,7))+'</div><div><h3>&nbsp;</h3>'+L(f.slice(7))+'</div>';
 }
-squad('sweSq',[[1,'Isak Sörqvist','Luleå'],[30,'Love Härenstam','Södertälje'],[35,'Måns Goos','BIK Karlskoga']],
-[[2,'Axel Elofsson','Örebro'],[3,'Oliwer Sjöström','Luleå'],[4,'Malte Gustafsson','HV71'],[5,'Sascha Boumedienne','Ohio State'],[6,'Karl Annborn','HV71'],[8,'Rocky Langvardt','Leksand'],[19,'William Håkansson','Luleå'],[20,'Liam Pettersson','Djurgården']],
-[[11,'Viktor Klingsell','Skellefteå'],[12,'Milton Gästrin','Brynäs'],[14,'Milan Sundström','Modo'],[15,'David Lövgren','Luleå'],[16,'Alexander Command','Örebro'],[17,'Morgan Anderberg','Växjö'],[18,'Theo Stockselius','Djurgården'],[22,'Loke Krantz','Linköping'],[23,'Bosse Meijer','Frölunda'],[24,'Leo Sundqvist','Brynäs'],[25,'Eddie Genborg (C)','Timrå'],[26,'Eric Nilson','Michigan State'],['–','Gustav Hillström','Brynäs'],['–','C. Juustovaara Karlsson','Luleå']]);
+var G=[[1,'Isak Sörqvist','Luleå'],[30,'Love Härenstam','Södertälje'],[35,'Måns Goos','BIK Karlskoga']],
+D=[[2,'Axel Elofsson','Örebro'],[3,'Oliwer Sjöström','Luleå'],[4,'Malte Gustafsson','HV71'],[5,'Sascha Boumedienne','Ohio State'],[6,'Karl Annborn','HV71'],[8,'Rocky Langvardt','Leksand'],[19,'William Håkansson','Luleå'],[20,'Liam Pettersson','Djurgården']],
+W=[[11,'Viktor Klingsell','Skellefteå'],[12,'Milton Gästrin','Brynäs'],[14,'Milan Sundström','Modo'],[15,'David Lövgren','Luleå'],[16,'Alexander Command','Örebro'],[17,'Morgan Anderberg','Växjö'],[18,'Theo Stockselius','Djurgården'],[22,'Loke Krantz','Linköping'],[23,'Bosse Meijer','Frölunda'],[24,'Leo Sundqvist','Brynäs'],[25,'Eddie Genborg (C)','Timrå'],[26,'Eric Nilson','Michigan State'],['–','Gustav Hillström','Brynäs'],['–','C. Juustovaara Karlsson','Luleå']];
+squad('sweSq',G,D,W);
 squad('finSq',[[1,'Jester Rossi','Kiekko-Pojat'],[30,'Jooa Sammalniemi','Lukko'],[31,'Patrik Kerkola','KalPa']],
 [[2,'Max Laatikainen','Sport'],[3,'Lenni Kokkonen','Kärpät'],[4,'Jesper Kotajärvi','KalPa'],[7,'Vertti Svensk','SaiPa'],[15,'Julius Saari','Erie Otters'],[22,'Veeti Ruotsalainen','Kärpät'],[25,'Lasse Boelius','Ässät'],[38,'Samu Alalauri','']],
 [[10,'Oliver Suvanto (C)','Tappara'],[12,'Atte Joki','HIFK'],[13,'Paavo Fugleberg','TPS'],[14,'Luca Santala','Kitchener Rangers'],[17,'Matias Vanhanen','Boston College'],[18,'Anttoni Uronen','HIFK'],[19,'Jesse Pärssinen','TPS'],[20,'Jeremi Virtanen','TPS'],[21,'Max Westergård','Frölunda'],[23,'Rasmus Kämäräinen','Moose Jaw'],[24,'Jere Somervuori','HIFK'],[27,'Eetu Orpana','Wisconsin'],[28,'Aapo Katavisto','Northern Michigan'],[32,'Oscar Hemming','Boston College']]);
@@ -302,8 +325,23 @@ function count(sec){ // siffror som räknar upp
   list.forEach(function(n){n[0].textContent=Math.round(n[1]*k)});if(k<1)requestAnimationFrame(f)})();
 }
 var shown=0,wT,wE;
+// idolkort: ny svensk spelare på varje sida. [vänster, topp, skala] per sida
+var KP=[[40,500,.98],[1540,70,.88],[1130,290,1.1],[1592,300,.98],[140,560,.86],[140,560,.86],[1592,300,.98],[1530,270,1.02],[925,560,.88]];
+var cards=[];[[G,'Målvakt'],[D,'Back'],[W,'Forward']].forEach(function(a){a[0].forEach(function(p){cards.push({nr:p[0],n:p[1].replace(' (C)',''),c:p[2],pos:/\(C\)/.test(p[1])?'Lagkapten':a[1]})})});
+var first=[25,30,4,5,26,12,19,18,11];cards.sort(function(a,b){var x=first.indexOf(a.nr),y=first.indexOf(b.nr);return (x<0?99:x)-(y<0?99:y)});
+var ki=0;
+function kort(i){var p=cards[ki++%cards.length],q=p.n.split(' '),fn=q.shift(),en=q.join(' ').replace('Juustovaara Karlsson','Juustovaara'),w=Math.min(118,en.length*13);
+ if(fn=='C.')fn='Casper';
+ $('kort').style.cssText='left:'+KP[i][0]+'px;top:'+KP[i][1]+'px;transform:scale('+KP[i][2]+')';
+ $('kort').innerHTML='<div class="kc"><svg viewBox="0 0 276 262"><path fill="#0057a8" d="M0 0h276v262H0z"/><path fill="#1f74c4" d="M0 262 130 0h60L60 262zM150 262 276 10v120L212 262z"/>'
+ +'<path fill="#d9a300" d="M84 40 40 62 6 158 48 176 74 116z"/><path fill="#ffcd00" d="M192 40 236 62 270 158 228 176 202 116z"/><path fill="#002a5c" d="M17 128 60 145 54 160 11 143zM259 128 216 145 222 160 265 143z"/>'
+ +'<path fill="#ffcd00" d="M84 40Q138 62 192 40L210 100 212 262H64L66 100z"/><path fill="#002a5c" d="M84 40Q138 74 192 40L186 34Q138 56 90 34zM64 226H212V244H64z"/>'
+ +'<text x="138" y="88" text-anchor="middle" font-size="23" font-weight="700" fill="#002a5c" textLength="'+w+'" lengthAdjust="spacingAndGlyphs">'+en.toUpperCase()+'</text>'
+ +(p.nr=='–'?'':'<text x="138" y="206" text-anchor="middle" font-size="128" font-weight="700" fill="#002a5c">'+p.nr+'</text>')+'</svg>'
+ +'<div class="n"><small>'+fn+'</small><b style="font-size:'+(en.length>10?38:44)+'px">'+en+'</b><span>'+p.pos+', '+p.c+'</span></div></div>';
+ S[i].appendChild($('kort'))}
 function swap(){S[shown].classList.remove('on');shown=cur;S[shown].classList.add('on');
- S[shown].insertBefore($('ice'),S[shown].querySelector('.in,.pep,#hs')); // snön bakom texten
+ kort(shown);S[shown].insertBefore($('ice'),S[shown].querySelector('.in,.pep,#hs')); // snön bakom texten
  count(S[shown])}
 function go(n){cur=(n+S.length)%S.length;t=0;draw();clearTimeout(wT);clearTimeout(wE);
  if(calm)return swap();
@@ -320,13 +358,35 @@ $('wire').setAttribute('d',wd);document.querySelector('#jul .g1').innerHTML=g[0]
 function draw(){for(var i=0;i<B.length;i++)B[i].style.width=(i<cur?100:i>cur?0:Math.min(100,t/SECS[cur]*100))+'%'}
 [].forEach.call(nav.children,function(b,i){b.onclick=function(){go(i);b.blur()}});
 function p2(n){return (n<10?'0':'')+n}
+// ljud: tuta och publikjubel görs i webbläsaren, inga ljudfiler
+var AC=window.AudioContext||window.webkitAudioContext,ax=null,mg=null;
+if(!AC)$('ljud').style.display='none';else $('ctl').classList.add('mute');
+function horn(at,len){[116.5,146.8,174.6,233].forEach(function(f,i){[-3,3].forEach(function(dt){var o=ax.createOscillator(),g=ax.createGain(),l=ax.createBiquadFilter();
+ o.type='sawtooth';o.frequency.value=f;o.detune.value=dt*3;l.type='lowpass';l.frequency.value=1100;
+ g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(.075,at+.08);g.gain.setValueAtTime(.075,at+len-.2);g.gain.linearRampToValueAtTime(0,at+len);
+ o.connect(l);l.connect(g);g.connect(mg);o.start(at);o.stop(at+len)})})}
+function cheer(at,len){var b=ax.createBuffer(1,ax.sampleRate*2,ax.sampleRate),d=b.getChannelData(0);for(var i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+ [[900,.5],[1900,.3]].forEach(function(x,i){var n=ax.createBufferSource(),f=ax.createBiquadFilter(),g=ax.createGain(),v=ax.createOscillator(),vg=ax.createGain();
+ n.buffer=b;n.loop=true;f.type='bandpass';f.frequency.value=x[0];f.Q.value=.8;v.frequency.value=.7+i*.5;vg.gain.value=x[1]*.2;v.connect(vg);
+ g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(x[1],at+1.2);g.gain.setValueAtTime(x[1],at+len*.55);g.gain.linearRampToValueAtTime(0,at+len);
+ var g2=ax.createGain();g2.gain.value=1;vg.connect(g2.gain);n.connect(f);f.connect(g2);g2.connect(g);g.connect(mg);n.start(at);n.stop(at+len);v.start(at);v.stop(at+len)})}
+function fest(){if(!ax||ax.state!='running')return false;mg.gain.cancelScheduledValues(0);mg.gain.value=.8;var n=ax.currentTime+.05;horn(n,2.4);horn(n+2.8,3.4);cheer(n+.4,13);return true}
+function tyst(){if(ax){mg.gain.setValueAtTime(mg.gain.value,ax.currentTime);mg.gain.linearRampToValueAtTime(0,ax.currentTime+.6)}}
+function ljudPa(){if(!AC)return;if(!ax){ax=new AC();mg=ax.createGain();mg.gain.value=.8;mg.connect(ax.destination)}
+ Promise.resolve(ax.resume()).then(function(){if(ax.state!='running')return;$('ctl').classList.remove('mute');$('ljud').style.display='none';
+  if($('air').className)fest();else{mg.gain.cancelScheduledValues(0);mg.gain.value=.8;horn(ax.currentTime+.05,.9)}})}
+$('ljud').onclick=function(){ljudPa();this.blur()};
+function konfetti(on){var h='';if(on&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))for(var i=0;i<80;i++){var w=14+i%4*5;
+ h+='<i style="left:'+(i*197)%1920+'px;width:'+w+'px;height:'+(w*1.7)+'px;background:'+['#0057a8','#fff','#002a5c','#c8102e','#1f8ae0','#ffe36b'][i%6]+';animation-duration:'+(3.4+i%7*.5)+'s;animation-delay:'+(i%23)*.17+'s"></i>'}
+ $('konf').innerHTML=h}
 var airSeen=0; // 1 = visad 21.00, 2 = visad 21.30
 function air(live){
  $('airh').textContent=live?'Nu släpps pucken!':'Sändningen har börjat!';
  $('airp').textContent=live?'Tryck på Home på fjärrkontrollen och öppna SVT Play-appen, eller byt till SVT1.':'Tryck på Home på fjärrkontrollen och öppna SVT Play-appen, eller byt till SVT1. Nedsläpp 21.30.';
  $('air').className='on';$('airx').focus();
+ konfetti(true);if(!live)fest();
 }
-function airOff(){$('air').className='';if(document.activeElement)document.activeElement.blur()}
+function airOff(){$('air').className='';konfetti(false);tyst();if(document.activeElement)document.activeElement.blur()}
 function airCheck(now){
  var want=now>=END?0:now>=START?2:now>=AIR?1:0;
  if(want>airSeen){airSeen=want;air(want==2)}
@@ -343,9 +403,9 @@ function tick(){
  }else{$('ten').style.display='none';$('clock').style.display='none';$('msg').style.display='block';
   $('mt').textContent=now<END?'Nu spelas det!':'Matchen är slut';$('mini').textContent=now<END?'Se matchen i SVT1':'Tack för i kväll'}
 }
-setInterval(tick,200);tick();
+kort(0);setInterval(tick,200);tick();
 
-var hide;function show(){$('ctl').className='show';clearTimeout(hide);hide=setTimeout(function(){$('ctl').className=''},4000)}
+var hide;function show(){$('ctl').classList.add('show');clearTimeout(hide);hide=setTimeout(function(){$('ctl').classList.remove('show')},4000)}
 function pause(){paused=!paused;$('pause').textContent=paused?'Fortsätt':'Pausa';show()}
 function full(){var e=document.documentElement,f=e.requestFullscreen||e.webkitRequestFullscreen,x=document.exitFullscreen||document.webkitExitFullscreen;
  try{var p=(document.fullscreenElement||document.webkitFullscreenElement)?x.call(document):f.call(e);if(p&&p.catch)p.catch(function(){})}catch(_){}
@@ -359,7 +419,7 @@ addEventListener('keydown',function(e){var k=e.key;
   return}
  var on=document.activeElement&&document.activeElement.tagName=='BUTTON';
  if(on&&(k==' '||k=='Enter'))return;if(k=='ArrowRight')go(cur+1);else if(k=='ArrowLeft')go(cur-1);
- else if((k==' '||k=='Enter')&&!on)pause();else if(k=='f'||k=='F')full();else return;
+ else if((k==' '||k=='Enter')&&!on){if($('ctl').classList.contains('mute'))ljudPa();else pause()}else if(k=='f'||k=='F')full();else return;
  e.preventDefault()});
 })();
 </script>
