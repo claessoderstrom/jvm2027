@@ -101,10 +101,10 @@ h2{font-size:104px}
 #air .ph{left:1080px;width:840px;-webkit-clip-path:polygon(169px 0,100% 0,100% 100%,0 100%);clip-path:polygon(169px 0,100% 0,100% 100%,0 100%);background-position:75% 50%}
 #air .tx{position:absolute;left:90px;top:110px;width:1080px}
 #air h2{font-size:190px;line-height:.88}
-#air p{font-size:52px;margin-top:34px;width:930px}
+#air p{font-size:58px;margin-top:34px;width:900px}
 #air .bt{margin-top:52px;display:flex}
 #air a,#air button{font:700 50px "Barlow Condensed",Arial,sans-serif;height:116px;line-height:104px;padding:0 48px;margin-right:24px;border:6px solid var(--blk);text-decoration:none;cursor:pointer;white-space:nowrap}
-#air a{background:var(--blk);color:#fff}#air button{background:none;color:var(--blk)}
+#air button{background:var(--blk);color:#fff}#air a{background:none;color:var(--blk)}
 #air a:focus,#air button:focus{outline:10px solid var(--blue);outline-offset:6px}
 #air.on h2{animation:up .7s both}
 /* nederkant */
@@ -202,7 +202,7 @@ button:focus{outline:5px solid var(--yel);outline-offset:3px}
 </section>
 
 <div id="air" role="alertdialog" aria-labelledby="airh"><div class="ph" style="background-image:url(bilder/anfall.jpg);--o:none"></div>
-<div class="tx"><h2 id="airh">Sändningen har börjat!</h2><p id="airp"></p><div class="bt"><a id="svt" href="https://www.svtplay.se/ishockey-junior-vm">Öppna SVT Play</a><button id="airx">Visa sidorna</button></div></div></div>
+<div class="tx"><h2 id="airh">Sändningen har börjat!</h2><p id="airp"></p><div class="bt"><button id="airx">Visa sidorna</button><a id="svt" href="https://www.svtplay.se/ishockey-junior-vm">På dator: svtplay.se</a></div></div></div>
 
 <div id="ctl"><button id="pause">Pausa</button><button id="full">Helskärm</button></div>
 <div id="bar"><strong>JVM 2027</strong><div id="nav"></div><span id="mini"></span></div>
@@ -239,8 +239,8 @@ function p2(n){return (n<10?'0':'')+n}
 var airSeen=0; // 1 = visad 21.00, 2 = visad 21.30
 function air(live){
  $('airh').textContent=live?'Nu släpps pucken!':'Sändningen har börjat!';
- $('airp').textContent=live?'Sverige–Finland är igång. Byt till SVT1 eller SVT Play.':'Byt till SVT1 eller SVT Play. Nedsläpp 21.30.';
- $('air').className='on';$('svt').focus();
+ $('airp').textContent=live?'Tryck på Home på fjärrkontrollen och öppna SVT Play-appen, eller byt till SVT1.':'Tryck på Home på fjärrkontrollen och öppna SVT Play-appen, eller byt till SVT1. Nedsläpp 21.30.';
+ $('air').className='on';$('airx').focus();
 }
 function airOff(){$('air').className='';if(document.activeElement)document.activeElement.blur()}
 function airCheck(now){
