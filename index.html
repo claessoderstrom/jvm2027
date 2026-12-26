@@ -150,6 +150,7 @@ h2{font-size:104px}
 .s.on .kc{animation:flip .8s .95s cubic-bezier(.2,1.1,.4,1) both}
 @keyframes flip{from{transform:perspective(900px) translateY(60px) rotateY(100deg);opacity:0}to{transform:none;opacity:1}}
 .kc svg{display:block;width:276px;height:262px;border-radius:8px 8px 0 0}
+.kc .fo{position:absolute;left:12px;top:12px;width:276px;height:262px;border-radius:8px 8px 0 0;background-size:cover;background-position:50% 20%}
 .kc .n{height:134px;background:#ffcd00;border-radius:0 0 8px 8px;padding:10px 14px;line-height:1}
 .kc .n b{display:block;font-size:44px;font-style:italic;font-weight:900;white-space:nowrap}
 .kc .n small{display:block;font-size:28px;font-weight:600;white-space:nowrap}
@@ -339,7 +340,10 @@ function kort(i){var p=cards[ki++%cards.length],q=p.n.split(' '),fn=q.shift(),en
  +'<text x="138" y="88" text-anchor="middle" font-size="23" font-weight="700" fill="#002a5c" textLength="'+w+'" lengthAdjust="spacingAndGlyphs">'+en.toUpperCase()+'</text>'
  +(p.nr=='–'?'':'<text x="138" y="206" text-anchor="middle" font-size="128" font-weight="700" fill="#002a5c">'+p.nr+'</text>')+'</svg>'
  +'<div class="n"><small>'+fn+'</small><b style="font-size:'+(en.length>10?38:44)+'px">'+en+'</b><span>'+p.pos+', '+p.c+'</span></div></div>';
- S[i].appendChild($('kort'))}
+ S[i].appendChild($('kort'));
+ // finns bilder/spelare/<efternamn>.jpg (a-z) visas fotot, annars den ritade tröjan
+ var src='bilder/spelare/'+en.toLowerCase().replace(/[åä]/g,'a').replace(/ö/g,'o')+'.jpg',im=new Image(),kc=$('kort').firstChild;
+ im.onload=function(){var d=document.createElement('div');d.className='fo';d.style.backgroundImage='url('+src+')';kc.insertBefore(d,kc.querySelector('.n'))};im.src=src}
 function swap(){S[shown].classList.remove('on');shown=cur;S[shown].classList.add('on');
  kort(shown);S[shown].insertBefore($('ice'),S[shown].querySelector('.in,.pep,#hs')); // snön bakom texten
  count(S[shown])}
