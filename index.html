@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sverige–Finland JVM 2027</title>
-<meta name="claude:search" content="Nedräkning på storbild inför hockeymatchen Sverige–Finland i JVM 2027. Nio helskärmssidor växlar automatiskt: klocka, inbördes möten, klassiska matcher, trupper, nyckelspelare, medaljer och spelschema. När sändningen börjar visas en stor notis med länk till SVT Play. Styrs med piltangenter eller fjärrkontroll. Matchfoton i bakgrunden, som grafik från en NHL-sändning i blått, gult, vitt och svart.">
+<meta name="claude:search" content="Nedräkning på storbild inför hockeymatchen Sverige–Finland i JVM 2027. Nio helskärmssidor växlar automatiskt: klocka, inbördes möten, klassiska matcher, trupper, nyckelspelare, medaljer och spelschema. När sändningen börjar visas en stor notis med länk till SVT Play. Styrs med piltangenter eller fjärrkontroll. Juldekor med ljusslinga, snö och tomteluvor. Matchfoton i bakgrunden, som grafik från en NHL-sändning i blått, gult, vitt och svart.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,800;1,900&display=swap">
 <style>
@@ -34,7 +34,7 @@ h2{font-size:104px}
 .flag{display:inline-block;width:112px;height:70px;margin:0 26px;vertical-align:18px}
 /* 1 */
 .art{position:absolute;left:0;top:0;width:1920px;height:960px}
-.team{position:absolute;top:48px;font-size:190px}
+.team{position:absolute;top:86px;font-size:190px}
 .team small{display:block;font-size:40px;font-weight:600;font-style:normal;line-height:1.2;margin-top:8px}
 #hs{left:90px}#hf{right:90px;text-align:right;color:var(--fin)}
 #clock{position:absolute;left:545px;top:440px;width:830px;height:250px;background:var(--blk);transform:skewX(-10deg);display:flex}
@@ -115,7 +115,7 @@ h2{font-size:104px}
 #wipe.go{visibility:visible}
 #wipe div{position:absolute;left:-240px;top:0;width:2400px;height:960px;transform:translateX(-2700px) skewX(-10deg)}
 #wipe.go div{animation:wipe 1.25s cubic-bezier(.7,0,.3,1) both}
-#wipe .w1{background:var(--yel)}#wipe .w2{background:var(--blue)}#wipe .w3{background:var(--blk)}
+#wipe .w1{background:var(--yel)}#wipe .w2{background:#c8102e}#wipe .w3{background:var(--blk)}
 #wipe.go .w2{animation-delay:.07s}#wipe.go .w3{animation-delay:.14s}
 #wipe.go .w4{animation-delay:.07s}
 #wipe p{position:absolute;left:240px;top:0;width:1920px;text-align:center;font-size:190px;line-height:930px;font-style:italic;font-weight:900;transform:skewX(10deg);white-space:nowrap}
@@ -126,6 +126,19 @@ h2{font-size:104px}
 /* isflingor */
 #ice i{position:absolute;top:-20px;border-radius:50%;background:#fff;opacity:.55;animation:fall linear infinite}
 @keyframes fall{from{transform:translate(0,0)}to{transform:translate(-220px,1000px)}}
+#ice svg{position:absolute;top:-60px;opacity:.42;animation:flake linear infinite}
+@keyframes flake{from{transform:translate(0,0) rotate(0)}to{transform:translate(-160px,1080px) rotate(300deg)}}
+/* jul */
+#jul{position:absolute;left:0;top:0;width:1920px;height:960px;z-index:2;pointer-events:none}
+#jul .g1{animation:blink 2.4s ease-in-out infinite}#jul .g2{animation:blink 2.4s -1.2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hat{position:absolute;overflow:visible}
+.s.on .hat{animation:hat .7s 1.25s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes hat{from{transform:translateY(-260px) rotate(-60deg)}to{transform:rotate(var(--r))}}
+#clock .sno{position:absolute;left:-6px;top:-24px;width:842px;height:56px}
+.mr .m b{position:relative}
+.mr .m b:before{content:"";position:absolute;left:68px;top:-17px;width:34px;height:22px;background:#8a6a1f;border-radius:5px 5px 0 0}
+.mr .m b:after{content:"";position:absolute;left:74px;top:-37px;width:22px;height:22px;border:5px solid #8a6a1f;border-radius:50%}
 /* sista tio sekunderna */
 #ten{display:none;position:absolute;left:0;top:0;width:1920px;height:1080px;z-index:6;background:var(--blue);text-align:center}
 #ten b{display:block;font-size:900px;line-height:1040px;font-style:italic;font-weight:900;color:var(--yel)}
@@ -155,7 +168,7 @@ h2{font-size:104px}
 #ctl.show{opacity:1}
 #ctl button{font:700 32px "Barlow Condensed",Arial,sans-serif;background:#000;color:#fff;border:3px solid #fff;height:70px;padding:0 28px;margin-left:12px;cursor:pointer}
 button:focus{outline:5px solid var(--yel);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){.s,.s.on{transition:none}.s.on .up,.s.on .zoom,.s.on .an,.s.on .hl,.s.on .hr,.s.on .slam,#air.on h2,.t0,.t1,#ten .t0,#ten .t1{animation:none}#ice{display:none}}
+@media(prefers-reduced-motion:reduce){.s,.s.on{transition:none}.s.on .up,.s.on .zoom,.s.on .an,.s.on .hl,.s.on .hr,.s.on .slam,#air.on h2,.t0,.t1,#ten .t0,#ten .t1{animation:none}.s.on .hat{animation:none;transform:rotate(var(--r))}#jul .g1,#jul .g2{animation:none}#ice{display:none}}
 </style>
 </head>
 <body>
@@ -163,11 +176,14 @@ button:focus{outline:5px solid var(--yel);outline-offset:3px}
 
 
 <section class="s on blk">
-<div class="hl" style="position:absolute;left:0;top:0;width:1920px;height:960px;-webkit-clip-path:polygon(0 0,1045px 0,876px 960px,0 960px);clip-path:polygon(0 0,1045px 0,876px 960px,0 960px);background:#0057a8"><div class="ph zoom" style="width:1440px;left:-400px;top:175px;background-image:url(bilder/anfall.jpg);--o:linear-gradient(180deg,#0057a8 0,rgba(0,87,168,.15) 14%,rgba(0,58,120,.2) 100%)"></div></div>
+<div class="hl" style="position:absolute;left:0;top:0;width:1920px;height:960px;-webkit-clip-path:polygon(0 0,1045px 0,876px 960px,0 960px);clip-path:polygon(0 0,1045px 0,876px 960px,0 960px);background:#0057a8"><div class="ph zoom" style="width:1440px;left:-400px;top:225px;background-image:url(bilder/anfall.jpg);--o:linear-gradient(180deg,#0057a8 0,rgba(0,87,168,.15) 14%,rgba(0,58,120,.2) 100%)"></div></div>
 <div class="hr" style="position:absolute;left:0;top:0;width:1920px;height:960px;-webkit-clip-path:polygon(1061px 0,1920px 0,1920px 960px,892px 960px);clip-path:polygon(1061px 0,1920px 0,1920px 960px,892px 960px)"><div class="ph zoom" style="left:760px;width:1845px;background-image:url(bilder/finland.jpg);--o:linear-gradient(180deg,rgba(247,250,252,.97) 0,rgba(247,250,252,.82) 24%,rgba(247,250,252,0) 48%)"></div></div>
+
+<div id="ice" aria-hidden="true"></div>
 <h1 class="team" id="hs">Sverige<svg class="flag" viewBox="0 0 16 10" aria-hidden="true"><path fill="#0057a8" d="M0 0h16v10H0z"/><path fill="#ffcd00" d="M5 0h2v10H5zM0 4h16v2H0z"/></svg><small>Regerande juniorvärldsmästare</small></h1>
 <h1 class="team" id="hf"><svg class="flag" viewBox="0 0 18 11" aria-hidden="true"><path fill="#fff" stroke="#c8d5df" stroke-width=".3" d="M0 0h18v11H0z"/><path fill="#12337c" d="M5 0h3v11H5z"/><path fill="#12337c" d="M0 4h18v3H0z"/></svg>Finland<small>Guld senast 2019</small></h1>
-<div id="clock" class="slam"><div><b id="ch">00</b><span>timmar</span></div><div><b id="cm">00</b><span>minuter</span></div><div><b id="cs">00</b><span>sekunder</span></div></div>
+<svg class="hat" viewBox="0 0 170 130" style="left:66px;top:38px;width:128px;height:98px;--r:-16deg" aria-hidden="true"><path fill="#d3122a" d="M18 104C20 40 70 4 112 14 142 22 158 48 160 78L132 74C126 60 116 54 106 56 124 72 134 88 138 104z"/><path fill="#a50d20" d="M106 56C124 72 134 88 138 104H112C114 84 108 66 92 54z"/><rect x="6" y="94" width="144" height="32" rx="16" fill="#fff"/><path fill="#d5e1ea" d="M10 114Q78 124 146 114 144 126 134 126H22Q12 126 10 114z"/><circle cx="148" cy="84" r="19" fill="#fff"/></svg><svg class="hat" viewBox="0 0 170 130" style="right:44px;top:40px;width:118px;height:90px;--r:14deg" aria-hidden="true"><path fill="#d3122a" d="M18 104C20 40 70 4 112 14 142 22 158 48 160 78L132 74C126 60 116 54 106 56 124 72 134 88 138 104z"/><path fill="#a50d20" d="M106 56C124 72 134 88 138 104H112C114 84 108 66 92 54z"/><rect x="6" y="94" width="144" height="32" rx="16" fill="#fff"/><path fill="#d5e1ea" d="M10 114Q78 124 146 114 144 126 134 126H22Q12 126 10 114z"/><circle cx="148" cy="84" r="19" fill="#fff"/></svg>
+<div id="clock" class="slam"><svg class="sno" viewBox="0 0 842 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M4 34Q20 8 70 14 130 2 190 14 260 4 320 12 400 0 470 12 540 4 610 14 690 2 760 14 820 6 838 32 836 44 822 40 806 30 790 42 770 56 750 38 700 26 660 36 640 54 616 38 540 26 470 36 446 50 424 36 330 26 270 38 250 56 226 38 160 26 110 38 92 50 74 38 40 30 22 42 6 46 4 34z"/><path fill="#d5e1ea" d="M22 42Q40 30 74 38 92 50 110 38 160 26 226 38 250 56 270 38 330 26 424 36 446 50 470 36 540 26 616 38 640 54 660 36 700 26 750 38 770 56 790 42 806 30 822 40 806 24 780 34 700 18 640 30 540 18 450 28 330 18 250 30 160 18 90 30 40 22 22 42z"/></svg><div><b id="ch">00</b><span>timmar</span></div><div><b id="cm">00</b><span>minuter</span></div><div><b id="cs">00</b><span>sekunder</span></div></div>
 <div id="msg"><p class="big" id="mt"></p></div>
 <div class="facts slam" style="animation-delay:1s"><p>Nedsläpp 21.30</p><p>SVT1 och SVT Play från 21.00</p><p>Red Deer, Kanada</p></div>
 </section>
@@ -237,7 +253,7 @@ button:focus{outline:5px solid var(--yel);outline-offset:3px}
 <div><b>USA</b><span>Nyårsnatten 02.30</span></div></div>
 </section>
 
-<div id="ice" aria-hidden="true"></div>
+<svg id="jul" viewBox="0 0 1920 960" aria-hidden="true"><path id="wire" fill="none" stroke="#1d3a2a" stroke-width="6"/><g class="g1"></g><g class="g2"></g><path fill="#fff" d="M0 936Q120 912 260 934 420 952 600 932 760 914 930 938 1100 954 1280 930 1440 912 1620 936 1780 952 1920 926V962H0z"/><path fill="#d5e1ea" d="M0 952Q300 934 600 950 930 962 1280 948 1620 958 1920 944V962H0z"/></svg>
 <div id="wipe" aria-hidden="true"><div class="w1"></div><div class="w2"></div><div class="w3"><p id="wt"></p></div>
 <svg id="puck" viewBox="0 0 900 120"><defs><linearGradient id="tr"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient></defs><path fill="url(#tr)" d="M0 62 800 26V94z"/><path fill="#2b313b" d="M740 44v34c0 34 150 34 150 0V44z"/><ellipse cx="815" cy="44" rx="75" ry="26" fill="#4a5361"/></svg></div>
 <div id="ten"><b id="tn"></b></div>
@@ -246,7 +262,7 @@ button:focus{outline:5px solid var(--yel);outline-offset:3px}
 <div class="tx"><h2 id="airh">Sändningen har börjat!</h2><p id="airp"></p><div class="bt"><button id="airx">Visa sidorna</button><a id="svt" href="https://www.svtplay.se/ishockey-junior-vm">På dator: svtplay.se</a></div></div></div>
 
 <div id="ctl"><button id="pause">Pausa</button><button id="full">Helskärm</button></div>
-<div id="bar"><strong>JVM 2027</strong><div id="nav"></div><span id="mini"></span></div>
+<div id="bar"><strong>Annandagshockey i JVM</strong><div id="nav"></div><span id="mini"></span></div>
 </div>
 <script>
 (function(){
@@ -286,13 +302,21 @@ function count(sec){ // siffror som räknar upp
   list.forEach(function(n){n[0].textContent=Math.round(n[1]*k)});if(k<1)requestAnimationFrame(f)})();
 }
 var shown=0,wT,wE;
-function swap(){S[shown].classList.remove('on');shown=cur;S[shown].classList.add('on');count(S[shown])}
+function swap(){S[shown].classList.remove('on');shown=cur;S[shown].classList.add('on');
+ S[shown].insertBefore($('ice'),S[shown].querySelector('.in,.pep,#hs')); // snön bakom texten
+ count(S[shown])}
 function go(n){cur=(n+S.length)%S.length;t=0;draw();clearTimeout(wT);clearTimeout(wE);
  if(calm)return swap();
  var w=$('wipe');$('wt').textContent=names[cur];w.className='';void w.offsetWidth;w.className='go';
  wT=setTimeout(swap,690);wE=setTimeout(function(){w.className=''},1450)}
 var fl='';for(var q=0;q<26;q++){var z=3+q%5*2;fl+='<i style="left:'+(q*83+q*q*7)%2100+'px;width:'+z+'px;height:'+z+'px;animation-duration:'+(9+q%7*2)+'s;animation-delay:-'+q*1.3+'s"></i>'}
-$('ice').innerHTML=fl;var lastS=-1;
+for(q=0;q<12;q++){z=26+q%4*12;fl+='<svg viewBox="-12 -12 24 24" style="left:'+(q*171+60)%2080+'px;width:'+z+'px;height:'+z+'px;animation-duration:'+(11+q%5*3)+'s;animation-delay:-'+q*2.7+'s"><path fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" d="M0-11V11M-9.5-5.5 9.5 5.5M-9.5 5.5 9.5-5.5M-3-9 0-6 3-9M-3 9 0 6 3 9M-9.3-1.9-5.2-3-6.3-7.1M9.3 1.9 5.2 3 6.3 7.1M-9.3 1.9-5.2 3-6.3 7.1M9.3-1.9 5.2-3 6.3-7.1"/></svg>'}
+$('ice').innerHTML=fl;
+// ljusslinga i överkant
+var wd='M0 4',g=['',''],col=['#ffcd00','#e8213b','#fff','#2f8f4e'],nb=0;
+for(q=0;q<6;q++){wd+='Q'+(q*320+160)+' 62 '+(q+1)*320+' 4';for(z=1;z<6;z++){var u=z/6,bx=q*320+320*u,by=4+116*u*(1-u);
+ g[nb%2]+='<path fill="#1d3a2a" d="M'+(bx-5)+' '+(by-2)+'h10v9h-10z"/><ellipse cx="'+bx+'" cy="'+(by+17)+'" rx="8" ry="12" fill="'+col[nb%4]+'" stroke="#0a0c10" stroke-opacity=".25" stroke-width="1.5"/>';nb++}}
+$('wire').setAttribute('d',wd);document.querySelector('#jul .g1').innerHTML=g[0];document.querySelector('#jul .g2').innerHTML=g[1];var lastS=-1;
 function draw(){for(var i=0;i<B.length;i++)B[i].style.width=(i<cur?100:i>cur?0:Math.min(100,t/SECS[cur]*100))+'%'}
 [].forEach.call(nav.children,function(b,i){b.onclick=function(){go(i);b.blur()}});
 function p2(n){return (n<10?'0':'')+n}
