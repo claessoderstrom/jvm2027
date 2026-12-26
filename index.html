@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Sverige–Finland JVM 2027</title>
+<meta name="claude:search" content="Nedräkning på storbild inför hockeymatchen Sverige–Finland i JVM 2027. Nio helskärmssidor växlar automatiskt: klocka, inbördes möten, klassiska matcher, trupper, nyckelspelare, medaljer och spelschema. Styrs med piltangenter eller fjärrkontroll. Ser ut som grafik från en NHL-sändning i blått, gult, vitt och svart.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,800;1,900&display=swap">
+<style>
+:root{color-scheme:dark;--blue:#0057a8;--deep:#003a78;--yel:#ffcd00;--ice:#f1f6fa;--fin:#12337c;--blk:#0a0c10}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#000}
+body{font:600 34px/1.2 "Barlow Condensed","Arial Narrow",Arial,sans-serif;color:#fff}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;background:var(--blk)}
+.s{position:absolute;left:0;top:0;width:1920px;height:960px;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s}
+.s.on{opacity:1;visibility:visible;transition:opacity .6s}
+.in{position:absolute;left:90px;right:90px;top:62px;bottom:50px}
+h1,h2,.big{font-style:italic;font-weight:900;line-height:.95}
+h2{font-size:104px}
+.sub{font-size:38px;font-weight:500;margin-top:14px}
+.ice{background:var(--ice);color:var(--blk)}
+.swe{background:var(--blue)}
+.blk{background:var(--blk)}
+/* rörelse in */
+.s.on .up{animation:up .7s both}
+@keyframes up{from{transform:translateX(-70px);opacity:0}to{transform:none;opacity:1}}
+/* 1 */
+.art{position:absolute;left:0;top:0;width:1920px;height:960px}
+.team{position:absolute;top:48px;font-size:190px}
+.team small{display:block;font-size:40px;font-weight:600;font-style:normal;line-height:1.2;margin-top:8px}
+#hs{left:90px}#hf{right:90px;text-align:right;color:var(--fin)}
+#clock{position:absolute;left:210px;top:440px;width:1500px;height:300px;background:var(--blk);transform:skewX(-10deg);display:flex}
+#clock div{flex:1;text-align:center;transform:skewX(10deg);padding-top:22px}
+#clock b{display:block;font-size:210px;line-height:.95;font-weight:700;font-variant-numeric:tabular-nums}
+#clock div:last-child b{color:var(--yel)}
+#clock span{font-size:34px;font-weight:500}
+#msg{display:none;position:absolute;left:210px;top:440px;width:1500px;height:300px;background:var(--blk);transform:skewX(-10deg);text-align:center}
+#msg p{transform:skewX(10deg);font-size:150px;line-height:300px}
+.facts{position:absolute;left:210px;width:1500px;top:785px;display:flex;justify-content:center;background:var(--yel);color:var(--blk);transform:skewX(-10deg)}
+.facts p{transform:skewX(10deg);padding:18px 38px;font-size:42px;font-weight:700;white-space:nowrap}
+/* 2 */
+.duel{display:flex;margin-top:55px;height:470px}
+.duel div{padding:36px 48px;display:flex;flex-direction:column;justify-content:space-between}
+.duel .big{font-size:310px;line-height:.8}
+.duel p{font-size:46px;font-weight:700}
+.note{position:absolute;bottom:0;font-size:40px;font-weight:500}
+/* 3 */
+.list{margin-top:34px}
+.row{display:grid;grid-template-columns:260px 420px 1fr 380px;align-items:center;height:73px;border-top:3px solid #c8d5df;font-size:42px}
+.row .sc{font-size:56px;font-weight:700}
+.row .w{justify-self:end;width:320px;text-align:center;transform:skewX(-10deg);font-weight:700;padding:4px 0}
+.w.S{background:var(--blue);color:#fff}.w.F{background:#fff;color:var(--fin);box-shadow:inset 0 0 0 4px var(--fin)}
+/* 4 */
+.cl{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:0;margin:46px -90px 0;height:640px}
+.cl div{padding:44px 44px 0 60px}
+.cl .y{font-size:120px}.cl .r{font-size:104px;font-weight:700;margin:26px 0 8px}
+.cl h3{font-size:42px;margin-top:6px}.cl p{font-size:36px;font-weight:500;line-height:1.25}
+/* trupp */
+.sq{display:grid;grid-template-columns:repeat(4,1fr);grid-column-gap:46px;margin-top:34px}
+.sq h3{font-size:42px;padding-bottom:8px;border-bottom:6px solid;margin-bottom:10px}
+.sq .g{margin-top:34px}
+.pl{display:flex;height:77px;align-items:center}
+.pl b{width:74px;font-size:50px;font-weight:700;flex:none}
+.pl span{font-size:35px;line-height:1.02;white-space:nowrap}
+.pl i{display:block;font-style:normal;font-weight:500;font-size:28px;opacity:.85}
+.sw{color:#fff}.sw b,.sw h3{color:var(--yel)}
+.fi b,.fi h3{color:var(--fin)}
+/* 7 */
+.st{display:grid;grid-template-columns:repeat(3,1fr);margin:34px -90px 0}
+.st div{height:345px;padding:34px 40px 0 200px;position:relative}
+.st .no{position:absolute;left:44px;top:32px;font-size:150px}
+.st h3{font-size:58px;line-height:1}.st p{font-size:35px;font-weight:500;margin-top:12px;line-height:1.22}
+.a{background:var(--blue)}.a .no{color:var(--yel)}.b{background:var(--ice);color:var(--blk)}.b .no,.b h3{color:var(--fin)}
+.a.alt{background:var(--deep)}.b.alt{background:#dbe6ef}
+/* 8 */
+.md{margin-top:48px}
+.mr{display:grid;grid-template-columns:330px repeat(3,1fr);height:260px;align-items:center;border-top:5px solid var(--blk)}
+.mr h3{font-size:86px;font-style:italic;font-weight:900}
+.mr .m{display:flex;align-items:center;font-size:44px}
+.mr .m b{width:170px;height:170px;border-radius:50%;margin-right:26px;text-align:center;font-size:110px;line-height:166px;font-weight:700}
+.au{background:#ffcd00}.ag{background:#c3ced7}.br{background:#cf8a4d}
+/* 9 */
+.pep{position:absolute;left:90px;top:80px;width:900px}
+.pep h2{font-size:200px;line-height:.86}
+.pep p{font-size:44px;font-weight:500;margin-top:30px}
+.sch{position:absolute;right:0;top:0;width:790px;height:960px;background:var(--yel);color:var(--blk);padding:80px 80px 0 70px}
+.sch h3{font-size:60px;margin-bottom:22px}
+.sch div{border-top:5px solid var(--blk);padding:22px 0 26px}
+.sch b{font-size:60px;font-weight:700;display:block;line-height:1.05}.sch span{font-size:38px;font-weight:500}
+/* nederkant */
+#bar{position:absolute;left:0;bottom:0;width:1920px;height:120px;background:#000;display:flex;align-items:center;padding:0 90px}
+#bar strong{font-size:44px;font-style:italic;font-weight:900;margin-right:44px;white-space:nowrap}
+#nav{flex:1;display:flex}
+#nav button{flex:1;height:70px;margin-right:12px;background:none;border:0;cursor:pointer}
+#nav i{display:block;height:10px;background:#3b4350;overflow:hidden;transform:skewX(-30deg)}
+#nav i u{display:block;height:10px;width:0;background:var(--yel)}
+#mini{font-size:60px;font-weight:700;margin-left:32px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#ctl{position:absolute;right:90px;bottom:140px;opacity:0;transition:opacity .3s;z-index:5}
+#ctl.show{opacity:1}
+#ctl button{font:700 32px "Barlow Condensed",Arial,sans-serif;background:#000;color:#fff;border:3px solid #fff;height:70px;padding:0 28px;margin-left:12px;cursor:pointer}
+button:focus{outline:5px solid var(--yel);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.s,.s.on{transition:none}.s.on .up{animation:none}}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<section class="s on swe">
+<svg class="art" viewBox="0 0 1920 960" aria-hidden="true">
+<path fill="#ffcd00" d="M0 325H1920V440H0zM690 0h125V960H690z"/>
+<path fill="#f1f6fa" d="M1045 0H1920V960H876z"/>
+<path fill="#12337c" d="M988 325 968 440H1920V325zM1120 0h125V960h-125z"/>
+<path fill="#0a0c10" d="M1035 0h26L892 960h-26z"/>
+</svg>
+<h1 class="team" id="hs">Sverige<small>Regerande juniorvärldsmästare</small></h1>
+<h1 class="team" id="hf">Finland<small>Guld senast 2019</small></h1>
+<div id="clock"><div><b id="ch">00</b><span>timmar</span></div><div><b id="cm">00</b><span>minuter</span></div><div><b id="cs">00</b><span>sekunder</span></div></div>
+<div id="msg"><p class="big" id="mt"></p></div>
+<div class="facts"><p>Nedsläpp 21.30</p><p>SVT1 och SVT Play från 21.00</p><p>Red Deer, Kanada</p></div>
+</section>
+
+<section class="s ice"><div class="in">
+<h2 class="up">Jämnare än så här blir det inte</h2>
+<p class="sub">Alla möten i JVM sedan 1977</p>
+<div class="duel up">
+<div style="flex:22;background:var(--blue);color:#fff"><p>Svenska segrar</p><span class="big" style="color:var(--yel)">22</span></div>
+<div style="flex:7;background:var(--blk);color:#fff"><p>Oavgjorda</p><span class="big">2</span></div>
+<div style="flex:20;background:#fff;color:var(--fin);box-shadow:inset 0 0 0 6px var(--fin)"><p>Finska segrar</p><span class="big">20</span></div>
+</div>
+<p class="note">Sex av de nio senaste mötena har slutat 3–2 eller 4–3. Samtliga nio har avgjorts med ett mål.</p>
+</div></section>
+
+<section class="s ice"><div class="in">
+<h2 class="up">Nio raka enmålsmatcher</h2>
+<div class="list up" id="games"></div>
+</div></section>
+
+<section class="s blk"><div class="in">
+<h2 class="up">Fyra matcher ingen glömmer</h2>
+<div class="cl up">
+<div class="a"><p class="big y">2012</p><h3>Semifinal, Calgary</h3><p class="r">3–2</p><p>Max Friberg avgör på straffar. Sverige går vidare och tar sitt första guld på 31 år.</p></div>
+<div class="b"><p class="big y">2014</p><h3>Final, Malmö</h3><p class="r">2–3</p><p>Rasmus Ristolainen tystar Malmö efter 9.42 av förlängningen. Finskt guld.</p></div>
+<div class="b alt"><p class="big y">2016</p><h3>Semifinal, Helsingfors</h3><p class="r">1–2</p><p>Antti Kalapudas gör segermålet i powerplay. Finland tar guld på hemmaplan.</p></div>
+<div class="a"><p class="big y">2026</p><h3>Semifinal, Minnesota</h3><p class="r">4–3</p><p>Anton Frondell sätter den avgörande straffen. I finalen slår Sverige Tjeckien med <span style="white-space:nowrap">4–2</span>.</p></div>
+</div></div></section>
+
+<section class="s swe"><div class="in sw">
+<h2 class="up">Juniorkronorna</h2>
+<div class="sq up" id="sweSq"></div>
+</div></section>
+
+<section class="s ice"><div class="in fi">
+<h2 class="up" style="color:var(--fin)">Nuoret Leijonat</h2>
+<div class="sq up" id="finSq"></div>
+</div></section>
+
+<section class="s blk"><div class="in">
+<h2 class="up">Håll ögonen på</h2>
+<div class="st up">
+<div class="a"><b class="big no">25</b><h3>Eddie Genborg</h3><p>Sveriges lagkapten. Forward i Timrå, tillhör Detroit Red Wings.</p></div>
+<div class="a alt"><b class="big no">30</b><h3>Love Härenstam</h3><p>Utsedd till bästa målvakt när Sverige tog guld i januari. Tillhör St. Louis Blues.</p></div>
+<div class="a"><b class="big no">4</b><h3>Malte Gustafsson</h3><p>HV71-backen som New York Islanders valde som nummer 13 i årets NHL-draft.</p></div>
+<div class="b"><b class="big no">10</b><h3>Oliver Suvanto</h3><p>Finlands lagkapten. Tappara-forward, vald som nummer 18 av Washington Capitals.</p></div>
+<div class="b alt"><b class="big no">32</b><h3>Oscar Hemming</h3><p>Boston College-forward, vald som nummer 14 av Columbus Blue Jackets.</p></div>
+<div class="b"><b class="big no">12</b><h3>Atte Joki</h3><p>Målskytt mot Sverige i semifinalen i januari. Spelar i HIFK, tillhör Dallas Stars.</p></div>
+</div></div></section>
+
+<section class="s ice"><div class="in">
+<h2 class="up">Finland har fler guld. Än så länge.</h2>
+<div class="md up">
+<div class="mr"><h3 style="color:var(--blue)">Sverige</h3><p class="m"><b class="au">3</b>guld</p><p class="m"><b class="ag">12</b>silver</p><p class="m"><b class="br">7</b>brons</p></div>
+<div class="mr"><h3 style="color:var(--fin)">Finland</h3><p class="m"><b class="au">5</b>guld</p><p class="m"><b class="ag">6</b>silver</p><p class="m"><b class="br">7</b>brons</p></div>
+</div>
+<p class="note">Svenska guld: 1981, 2012, 2026. Finska guld: 1987, 1998, 2014, 2016, 2019.</p>
+</div></section>
+
+<section class="s swe">
+<svg class="art" viewBox="0 0 1920 960" aria-hidden="true"><g fill="none" stroke="#1f74c4" stroke-width="16"><circle cx="560" cy="700" r="330"/><path d="M560-10V970"/><path d="M60-10V970M1080-10V970" stroke-width="30"/></g><circle cx="560" cy="700" r="22" fill="#1f74c4"/></svg>
+<div class="pep up"><h2>Heja<br>Sverige!</h2><p>Nio spelare från guldlaget är tillbaka för att försvara titeln.</p><p>Senaste mötet, i Nyköping i höst, vann Sverige med 4–2.</p><p>Förbundskapten Magnus Hävelid leder laget.</p></div>
+<div class="sch"><h3>Sveriges väg i grupp A</h3>
+<div><b>Finland</b><span>I kväll 21.30</span></div>
+<div><b>Slovakien</b><span>Söndag 27 december 21.30</span></div>
+<div><b>Tyskland</b><span>Natten mot onsdag 30 december 02.30</span></div>
+<div><b>USA</b><span>Nyårsnatten 02.30</span></div></div>
+</section>
+
+<div id="ctl"><button id="pause">Pausa</button><button id="full">Helskärm</button></div>
+<div id="bar"><strong>JVM 2027</strong><div id="nav"></div><span id="mini"></span></div>
+</div>
+<script>
+(function(){
+var START=Date.UTC(2026,11,26,20,30,0), END=START+2.75*36e5; // 21.30 svensk tid
+var SECS=[16,13,18,20,24,24,22,14,18]; // sekunder per sida
+function $(i){return document.getElementById(i)}
+var games=[['4 jan 2026','Semifinal','4–3','S','straffar'],['4 jan 2025','Semifinal','3–4','F','förlängning'],['31 dec 2023','Gruppspel','4–5','F',''],['2 jan 2023','Kvartsfinal','3–2','S',''],['19 aug 2022','Semifinal','0–1','F',''],['2 jan 2021','Kvartsfinal','2–3','F',''],['5 jan 2020','Bronsmatch','3–2','S',''],['26 dec 2019','Gruppspel','3–2','S','förlängning'],['26 dec 2018','Gruppspel','2–1','S','']];
+$('games').innerHTML=games.map(function(g){return '<div class="row"><span>'+g[0]+'</span><span>'+g[1]+'</span><span><span class="sc">'+g[2]+'</span> &nbsp;'+g[4]+'</span><span class="w '+g[3]+'">'+(g[3]=='S'?'Sverige':'Finland')+'</span></div>'}).join('');
+function squad(id,g,d,f){
+ function L(a){return a.map(function(p){return '<div class="pl"><b>'+p[0]+'</b><span>'+p[1]+'<i>'+(p[2]||'&nbsp;')+'</i></span></div>'}).join('')}
+ $(id).innerHTML='<div><h3>Målvakter</h3>'+L(g)+'</div><div><h3>Backar</h3>'+L(d)+'</div><div><h3>Forwards</h3>'+L(f.slice(0,7))+'</div><div><h3>&nbsp;</h3>'+L(f.slice(7))+'</div>';
+}
+squad('sweSq',[[1,'Isak Sörqvist','Luleå'],[30,'Love Härenstam','Södertälje'],[35,'Måns Goos','BIK Karlskoga']],
+[[2,'Axel Elofsson','Örebro'],[3,'Oliwer Sjöström','Luleå'],[4,'Malte Gustafsson','HV71'],[5,'Sascha Boumedienne','Ohio State'],[6,'Karl Annborn','HV71'],[8,'Rocky Langvardt','Leksand'],[19,'William Håkansson','Luleå'],[20,'Liam Pettersson','Djurgården']],
+[[11,'Viktor Klingsell','Skellefteå'],[12,'Milton Gästrin','Brynäs'],[14,'Milan Sundström','Modo'],[15,'David Lövgren','Luleå'],[16,'Alexander Command','Örebro'],[17,'Morgan Anderberg','Växjö'],[18,'Theo Stockselius','Djurgården'],[22,'Loke Krantz','Linköping'],[23,'Bosse Meijer','Frölunda'],[24,'Leo Sundqvist','Brynäs'],[25,'Eddie Genborg (C)','Timrå'],[26,'Eric Nilson','Michigan State'],['–','Gustav Hillström','Brynäs'],['–','C. Juustovaara Karlsson','Luleå']]);
+squad('finSq',[[1,'Jester Rossi','Kiekko-Pojat'],[30,'Jooa Sammalniemi','Lukko'],[31,'Patrik Kerkola','KalPa']],
+[[2,'Max Laatikainen','Sport'],[3,'Lenni Kokkonen','Kärpät'],[4,'Jesper Kotajärvi','KalPa'],[7,'Vertti Svensk','SaiPa'],[15,'Julius Saari','Erie Otters'],[22,'Veeti Ruotsalainen','Kärpät'],[25,'Lasse Boelius','Ässät'],[38,'Samu Alalauri','']],
+[[10,'Oliver Suvanto (C)','Tappara'],[12,'Atte Joki','HIFK'],[13,'Paavo Fugleberg','TPS'],[14,'Luca Santala','Kitchener Rangers'],[17,'Matias Vanhanen','Boston College'],[18,'Anttoni Uronen','HIFK'],[19,'Jesse Pärssinen','TPS'],[20,'Jeremi Virtanen','TPS'],[21,'Max Westergård','Frölunda'],[23,'Rasmus Kämäräinen','Moose Jaw'],[24,'Jere Somervuori','HIFK'],[27,'Eetu Orpana','Wisconsin'],[28,'Aapo Katavisto','Northern Michigan'],[32,'Oscar Hemming','Boston College']]);
+
+function fit(){var w=innerWidth,h=innerHeight,k=Math.min(w/1920,h/1080);
+ $('stage').style.transform='translate('+(w-1920*k)/2+'px,'+(h-1080*k)/2+'px) scale('+k+')'}
+addEventListener('resize',fit);fit();
+
+var S=document.querySelectorAll('.s'),nav=$('nav'),cur=0,t=0,paused=false,last=Date.now(),names=['Nedräkning','Inbördes möten','Senaste matcherna','Klassiker','Sveriges trupp','Finlands trupp','Nyckelspelare','Medaljer','Heja Sverige'];
+nav.innerHTML=names.map(function(n){return '<button aria-label="'+n+'"><i><u></u></i></button>'}).join('');
+var B=nav.querySelectorAll('u');
+function go(n){S[cur].classList.remove('on');cur=(n+S.length)%S.length;S[cur].classList.add('on');t=0;draw()}
+function draw(){for(var i=0;i<B.length;i++)B[i].style.width=(i<cur?100:i>cur?0:Math.min(100,t/SECS[cur]*100))+'%'}
+[].forEach.call(nav.children,function(b,i){b.onclick=function(){go(i);b.blur()}});
+function p2(n){return (n<10?'0':'')+n}
+function tick(){
+ var now=Date.now(),d=Math.min(1,(now-last)/1000);last=now;
+ if(!paused){t+=d;if(t>=SECS[cur])go(cur+1);else draw()}
+ var r=Math.ceil((START-now)/1000);
+ if(r>0){var h=p2(Math.floor(r/3600)),m=p2(Math.floor(r%3600/60)),s=p2(r%60);
+  $('ch').textContent=h;$('cm').textContent=m;$('cs').textContent=s;$('mini').textContent=h+':'+m+':'+s;
+ }else{$('clock').style.display='none';$('msg').style.display='block';
+  $('mt').textContent=now<END?'Nu spelas det!':'Matchen är slut';$('mini').textContent=now<END?'Se matchen i SVT1':'Tack för i kväll'}
+}
+setInterval(tick,200);tick();
+
+var hide;function show(){$('ctl').className='show';clearTimeout(hide);hide=setTimeout(function(){$('ctl').className=''},4000)}
+function pause(){paused=!paused;$('pause').textContent=paused?'Fortsätt':'Pausa';show()}
+function full(){var e=document.documentElement,f=e.requestFullscreen||e.webkitRequestFullscreen,x=document.exitFullscreen||document.webkitExitFullscreen;
+ try{var p=(document.fullscreenElement||document.webkitFullscreenElement)?x.call(document):f.call(e);if(p&&p.catch)p.catch(function(){})}catch(_){}
+ try{navigator.wakeLock.request('screen').catch(function(){})}catch(_){}}
+$('pause').onclick=function(){pause();this.blur()};$('full').onclick=function(){full();this.blur()};
+addEventListener('mousemove',show);addEventListener('touchstart',show);show();
+addEventListener('keydown',function(e){var k=e.key,on=document.activeElement&&document.activeElement.tagName=='BUTTON';
+ if(on&&(k==' '||k=='Enter'))return;if(k=='ArrowRight')go(cur+1);else if(k=='ArrowLeft')go(cur-1);
+ else if((k==' '||k=='Enter')&&!on)pause();else if(k=='f'||k=='F')full();else return;
+ e.preventDefault()});
+})();
+</script>
+</body>
+</html>
